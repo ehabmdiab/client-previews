@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Familiar 75 | Trusted Medical Care in Houston, TX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-center py-2 text-xs font-medium">
+        Exclusive preview crafted for Clínica Familiar 75 — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-blue-900 mb-4">Clínica Familiar 75</h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">Your trusted medical home in Houston, TX. Compassionate, professional, and accessible healthcare for your entire family.</p>
+        <div class="flex flex-col md:flex-row gap-4 justify-center">
+            <a href="https://wa.me/18322806037" class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition">Book via WhatsApp</a>
+            <a href="tel:+18322806037" class="bg-blue-900 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-blue-800 transition">Call Now: (832) 280-6037</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="py-16 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Medical Services</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Primary Care & Checkups</h3>
+                <p class="text-gray-600">Comprehensive physical exams and routine health maintenance for patients of all ages.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Urgent Walk-In Care</h3>
+                <p class="text-gray-600">Fast, reliable medical attention for non-emergency illnesses and minor injuries.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Lab Testing & Diagnostics</h3>
+                <p class="text-gray-600">On-site diagnostic testing to provide you with quick and accurate health results.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Preventive Health Screenings</h3>
+                <p class="text-gray-600">Proactive screenings to detect health issues early and keep your family thriving.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Chronic Condition Management</h3>
+                <p class="text-gray-600">Ongoing support and personalized treatment plans for diabetes, hypertension, and more.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Follow-Ups & Consultations</h3>
+                <p class="text-gray-600">Dedicated time to discuss your health concerns and review your progress with our doctor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-blue-50 py-16 px-6">
+        <div class="max-w-3xl mx-auto text-center">
+            <div class="text-yellow-500 text-2xl mb-4">★★★★★</div>
+            <p class="text-lg italic text-gray-700 mb-6">"Amazing staff! The clinic is clean, modern, and well-managed. I always feel valued and cared for here. GREAT doctor and kind at heart. Gives maximum time to hear his patients I’ve never felt more comfortable discussing my health concerns."</p>
+            <p class="font-bold text-blue-900">4.9 Stars from 50 Verified Google Reviews</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="py-16 px-6 max-w-md mx-auto">
+        <h2 class="text-2xl font-bold text-center mb-8">Request an Appointment</h2>
+        <form id="bookingForm" class="space-y-4">
+            <input type="text" id="name" placeholder="Your Name" required class="w-full p-3 border rounded-lg">
+            <input type="tel" id="phone" placeholder="Your Phone Number" required class="w-full p-3 border rounded-lg">
+            <select id="service" class="w-full p-3 border rounded-lg">
+                <option>Primary Care</option>
+                <option>Urgent Care</option>
+                <option>Lab Testing</option>
+                <option>Other</option>
+            </select>
+            <button type="submit" class="w-full bg-blue-900 text-white py-4 rounded-lg font-bold hover:bg-blue-800">Send Booking Request</button>
+        </form>
+    </section>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const msg = `Hello, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+            window.location.href = `https://wa.me/18322806037?text=${encodeURIComponent(msg)}`;
+        });
+    </script>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 text-center">
+        <p>901 S 75th St, Houston, TX 77023</p>
+        <p class="mt-2 text-gray-400">&copy; 2023 Clínica Familiar 75</p>
+    </footer>
+
+    <!-- Sticky Mobile Bar -->
+    <div class="fixed bottom-0 left-0 w-full bg-white border-t flex md:hidden">
+        <a href="tel:+18322806037" class="flex-1 text-center py-4 text-blue-900 font-bold border-r">Call</a>
+        <a href="https://wa.me/18322806037" class="flex-1 text-center py-4 text-green-600 font-bold">WhatsApp</a>
+    </div>
+
+</body>
+</html>
