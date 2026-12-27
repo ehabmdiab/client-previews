@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Expert Mobile Mechanic of Phoenix | Professional Car Repair</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-center py-2 text-xs px-4">
+        Exclusive preview crafted for The Expert Mobile Mechanic of Phoenix — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-blue-900 mb-4">The Expert Mobile Mechanic of Phoenix</h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">Professional, reliable, and affordable car repair services delivered right to your doorstep in Phoenix, AZ.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="https://wa.me/16029552115" class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition">Book via WhatsApp</a>
+            <a href="tel:+16029552115" class="bg-blue-900 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-blue-800 transition">Call Now: (602) 955-2115</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="py-16 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Professional Services</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Engine Diagnostics & Repair</h3>
+                <p class="text-gray-600">Advanced computer diagnostics to identify and fix engine issues quickly and accurately.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Brake & Suspension Service</h3>
+                <p class="text-gray-600">Ensure your safety with professional brake pad replacements and suspension system repairs.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Oil Change & Maintenance</h3>
+                <p class="text-gray-600">Keep your engine running smoothly with high-quality oil changes and routine fluid checks.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">AC & Cooling System Repair</h3>
+                <p class="text-gray-600">Stay cool in the Phoenix heat with expert air conditioning and cooling system maintenance.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Transmission Service</h3>
+                <p class="text-gray-600">Comprehensive transmission fluid flushes and repair services to keep your vehicle shifting perfectly.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Tire & Wheel Alignment</h3>
+                <p class="text-gray-600">Improve handling and fuel efficiency with professional tire services and wheel alignment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-blue-50 py-16 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold mb-2">Trusted by Phoenix Drivers</h2>
+            <div class="text-yellow-500 text-2xl mb-4">★★★★★ <span class="text-gray-700 text-lg font-semibold">4.8 / 5.0 (50 Reviews)</span></div>
+            <p class="italic text-lg text-gray-700 mb-6">"I've been coming here for years, and Luis and his mechanic will go above and beyond everytime, they take professional measures to insurance you receive the best results and services, and the price is the best in town, they really know how to..."</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="py-16 px-6 max-w-xl mx-auto">
+        <h2 class="text-2xl font-bold mb-6 text-center">Book Your Appointment</h2>
+        <form id="bookingForm" class="space-y-4">
+            <input type="text" id="name" placeholder="Your Name" class="w-full p-3 border rounded-lg" required>
+            <input type="tel" id="phone" placeholder="Your Phone Number" class="w-full p-3 border rounded-lg" required>
+            <select id="service" class="w-full p-3 border rounded-lg">
+                <option>Engine Diagnostics</option>
+                <option>Brake & Suspension</option>
+                <option>Oil Change</option>
+                <option>AC Repair</option>
+                <option>Transmission</option>
+                <option>Tire & Alignment</option>
+            </select>
+            <button type="submit" class="w-full bg-blue-900 text-white py-4 rounded-lg font-bold hover:bg-blue-800">Send Booking Request</button>
+        </form>
+    </section>
+
+    <footer class="text-center py-8 text-gray-500 text-sm">
+        <p>4219 W Whitton Ave, Phoenix, AZ 85019</p>
+        <p>&copy; 2023 The Expert Mobile Mechanic of Phoenix</p>
+    </footer>
+
+    <!-- Sticky Bottom Bar -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t p-4 flex gap-4 md:hidden">
+        <a href="tel:+16029552115" class="flex-1 text-center bg-blue-900 text-white py-3 rounded-lg font-bold">Call</a>
+        <a href="https://wa.me/16029552115" class="flex-1 text-center bg-green-600 text-white py-3 rounded-lg font-bold">WhatsApp</a>
+    </div>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const msg = `Hello, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+            window.location.href = `https://wa.me/16029552115?text=${encodeURIComponent(msg)}`;
+        });
+    </script>
+</body>
+</html>
