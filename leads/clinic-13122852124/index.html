@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relentless Barbershop - Loop | Chicago's Premier Grooming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Banner -->
+    <div class="bg-black text-white text-xs text-center py-2 px-4">
+        Exclusive preview crafted for Relentless Barbershop - Loop — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-6 py-16 text-center">
+            <h1 class="text-5xl font-bold mb-4">Relentless Barbershop - Loop</h1>
+            <p class="text-xl text-gray-600 mb-8">The finest grooming experience in the heart of Chicago, IL.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/13122852124" class="bg-green-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-700 transition">Book via WhatsApp</a>
+                <a href="tel:+13122852124" class="bg-gray-900 text-white px-8 py-3 rounded-lg font-semibold hover:bg-black transition">Call Now: (312) 285-2124</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2">Precision Haircuts & Fades</h3>
+                <p class="text-gray-600">Expertly crafted fades and modern cuts tailored to your unique hair texture and style.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2">Hot Towel Straight Razor Shave</h3>
+                <p class="text-gray-600">A classic, relaxing ritual featuring hot towels and a precise straight razor finish.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2">Beard Trim & Sculpting</h3>
+                <p class="text-gray-600">Keep your facial hair sharp with professional shaping, lining, and conditioning treatments.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2">Classic & Kids Cuts</h3>
+                <p class="text-gray-600">Timeless styles for gentlemen and quality cuts for the younger generation.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2">Scalp & Hair Treatments</h3>
+                <p class="text-gray-600">Revitalize your scalp and hair health with our premium conditioning and cleansing services.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2">VIP Grooming Packages</h3>
+                <p class="text-gray-600">The ultimate experience combining multiple services for a complete, refreshed look.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-gray-900 text-white py-16">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <div class="text-yellow-400 text-2xl mb-4">★★★★★</div>
+            <p class="text-lg italic mb-6">"Edgar consistently delivers a top-notch haircut paired with exceptional professionalism and customer service. He is an outstanding barber who takes pride in his craft. His professionalism and attention to detail make each visit a great"</p>
+            <p class="font-bold">— Verified Google Review (4.9/5 stars from 50 reviews)</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="max-w-xl mx-auto px-6 py-16">
+        <h2 class="text-2xl font-bold mb-6 text-center">Quick Appointment</h2>
+        <form id="bookingForm" class="space-y-4">
+            <input type="text" id="name" placeholder="Your Name" required class="w-full p-3 border rounded-lg">
+            <input type="tel" id="phone" placeholder="Your Phone" required class="w-full p-3 border rounded-lg">
+            <select id="service" class="w-full p-3 border rounded-lg">
+                <option>Precision Haircuts & Fades</option>
+                <option>Hot Towel Straight Razor Shave</option>
+                <option>Beard Trim & Sculpting</option>
+                <option>Classic & Kids Cuts</option>
+                <option>Scalp & Hair Treatments</option>
+                <option>VIP Grooming Packages</option>
+            </select>
+            <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700">Send Booking Request</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 text-gray-500 text-sm">
+        <p>56 W Van Buren St, Chicago, IL 60604</p>
+        <p>&copy; 2023 Relentless Barbershop - Loop</p>
+    </footer>
+
+    <!-- Mobile Sticky Bar -->
+    <div class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 p-4 flex gap-4 md:hidden">
+        <a href="tel:+13122852124" class="flex-1 text-center bg-gray-900 text-white py-3 rounded-lg font-bold">Call</a>
+        <a href="https://wa.me/13122852124" class="flex-1 text-center bg-green-600 text-white py-3 rounded-lg font-bold">WhatsApp</a>
+    </div>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const text = `Hi, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+            window.location.href = `https://wa.me/13122852124?text=${encodeURIComponent(text)}`;
+        });
+    </script>
+</body>
+</html>
