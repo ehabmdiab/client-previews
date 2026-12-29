@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E.S Auto Repair | Trusted Car Repair in Los Angeles</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-center py-2 text-sm px-4">
+        Exclusive preview crafted for E.S Auto Repair — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white border-b border-gray-200">
+        <nav class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-2xl font-bold text-blue-900 mb-4 md:mb-0">E.S AUTO REPAIR</div>
+            <div class="flex gap-4">
+                <a href="https://wa.me/12136288818" class="bg-green-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-700 transition">Book via WhatsApp</a>
+                <a href="tel:+12136288818" class="bg-blue-900 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-800 transition">Call Now</a>
+            </div>
+        </nav>
+        <div class="max-w-6xl mx-auto px-6 py-16 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">Expert Car Repair in Los Angeles, CA</h1>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">Reliable, professional, and honest service for all vehicle makes and models. Serving the LA community for over a decade.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#booking" class="bg-blue-900 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-blue-800">Schedule Appointment</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Professional Services</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-3 text-blue-900">Engine Diagnostics & Repair</h3>
+                <p class="text-gray-600">Advanced computer diagnostics to identify and fix engine issues quickly and accurately.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-3 text-blue-900">Brake & Suspension Service</h3>
+                <p class="text-gray-600">Ensure your safety with our expert brake pad replacement and suspension tuning services.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-3 text-blue-900">Oil Change & Maintenance</h3>
+                <p class="text-gray-600">Keep your engine running smooth with high-quality oil changes and routine fluid checks.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-3 text-blue-900">AC & Cooling System Repair</h3>
+                <p class="text-gray-600">Stay cool in the LA heat with our comprehensive AC recharge and cooling system repairs.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-3 text-blue-900">Transmission Service</h3>
+                <p class="text-gray-600">Expert transmission fluid flushes and complex repairs to keep your vehicle shifting perfectly.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-3 text-blue-900">Tire & Wheel Alignment</h3>
+                <p class="text-gray-600">Precision wheel alignment and tire balancing for better fuel economy and handling.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-blue-50 py-16">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Trusted by Our Community</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-md">
+                <div class="text-yellow-500 text-2xl mb-4">★★★★★</div>
+                <p class="text-lg italic text-gray-700 mb-6">"I've been bringing my cars here for about 10 years. Tony and his team have worked on my 2007 BMW, my '97 Volvo, and now my 2017 Subaru. Whenever my cars started showing their age and needed attention, I always felt reassured and safe."</p>
+                <p class="font-bold text-gray-900">— Verified Google Review (4.7/5 Stars from 50 Reviews)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="booking" class="max-w-2xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-center mb-8">Book Your Appointment</h2>
+        <form id="bookingForm" class="bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+            <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Full Name</label>
+                <input type="text" id="name" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+            </div>
+            <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Phone Number</label>
+                <input type="tel" id="phone" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+            </div>
+            <div class="mb-6">
+                <label class="block text-sm font-medium mb-1">Service Needed</label>
+                <select id="service" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                    <option>Engine Diagnostics</option>
+                    <option>Brake Service</option>
+                    <option>Oil Change</option>
+                    <option>AC Repair</option>
+                    <option>Transmission</option>
+                    <option>Tire Alignment</option>
+                </select>
+            </div>
+            <button type="button" onclick="sendWhatsApp()" class="w-full bg-green-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition">Send Booking Request</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 text-center">
+        <p class="mb-2">410 W College St, Los Angeles, CA 90012</p>
+        <p class="text-gray-400">© 2023 E.S Auto Repair. All rights reserved.</p>
+    </footer>
+
+    <!-- Sticky Mobile Bar -->
+    <div class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 p-4 flex gap-4 md:hidden">
+        <a href="tel:+12136288818" class="flex-1 bg-blue-900 text-white text-center py-3 rounded-lg font-bold">Call</a>
+        <a href="https://wa.me/12136288818" class="flex-1 bg-green-600 text-white text-center py-3 rounded-lg font-bold">WhatsApp</a>
+    </div>
+
+    <script>
+        function sendWhatsApp() {
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = `Hello, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+            const url = `https://wa.me/12136288818?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
