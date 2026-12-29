@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Union Medical Center | Trusted Healthcare in Chicago, IL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-center py-2 text-sm px-4">
+        Exclusive preview crafted for Union Medical Center — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-blue-900 mb-4">Union Medical Center</h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">Providing professional and compassionate healthcare services in the heart of Chicago, IL.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="https://wa.me/17736222876" class="bg-green-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-700 transition">Book via WhatsApp</a>
+            <a href="tel:+17736222876" class="bg-blue-900 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-800 transition">Call Now: (773) 622-2876</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="py-16 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Medical Services</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2 text-blue-900">Primary Care & Checkups</h3>
+                <p class="text-gray-600">Comprehensive physical exams and routine health maintenance for patients of all ages.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2 text-blue-900">Urgent Walk-In Care</h3>
+                <p class="text-gray-600">Immediate medical attention for non-life-threatening illnesses and minor injuries.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2 text-blue-900">Lab Testing & Diagnostics</h3>
+                <p class="text-gray-600">On-site diagnostic services to ensure fast and accurate results for your health needs.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2 text-blue-900">Preventive Health Screenings</h3>
+                <p class="text-gray-600">Proactive screening programs to identify health risks early and maintain long-term wellness.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2 text-blue-900">Chronic Condition Management</h3>
+                <p class="text-gray-600">Personalized treatment plans for managing diabetes, hypertension, and other chronic issues.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-2 text-blue-900">Follow-Ups & Consultations</h3>
+                <p class="text-gray-600">Dedicated time to discuss your progress, test results, and ongoing treatment strategies.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-blue-50 py-16 px-6 text-center">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-yellow-500 text-2xl mb-2">★★★★☆</div>
+            <p class="text-2xl italic text-gray-800 mb-4">"Highly recommend very professional and experienced."</p>
+            <p class="font-bold text-blue-900">4.3 stars from 50 verified Google reviews</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="py-16 px-6 max-w-md mx-auto">
+        <h2 class="text-2xl font-bold mb-6 text-center">Request an Appointment</h2>
+        <form id="bookingForm" class="space-y-4">
+            <input type="text" id="name" placeholder="Your Name" required class="w-full p-3 border rounded-lg">
+            <input type="tel" id="phone" placeholder="Your Phone" required class="w-full p-3 border rounded-lg">
+            <select id="service" class="w-full p-3 border rounded-lg">
+                <option>Primary Care</option>
+                <option>Urgent Care</option>
+                <option>Lab Testing</option>
+            </select>
+            <button type="submit" class="w-full bg-blue-900 text-white py-3 rounded-lg font-bold hover:bg-blue-800">Send Booking Request</button>
+        </form>
+        <script>
+            document.getElementById('bookingForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const service = document.getElementById('service').value;
+                const msg = `Hello, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+                window.location.href = `https://wa.me/17736222876?text=${encodeURIComponent(msg)}`;
+            });
+        </script>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 text-center">
+        <p>7107 W Belmont Ave #7, Chicago, IL 60634</p>
+        <p class="mt-2 text-gray-400">&copy; 2023 Union Medical Center</p>
+    </footer>
+
+    <!-- Sticky Mobile Bar -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t flex md:hidden">
+        <a href="tel:+17736222876" class="flex-1 text-center py-4 text-blue-900 font-bold border-r">Call</a>
+        <a href="https://wa.me/17736222876" class="flex-1 text-center py-4 text-green-600 font-bold">WhatsApp</a>
+    </div>
+
+</body>
+</html>
