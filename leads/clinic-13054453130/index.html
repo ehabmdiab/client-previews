@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Edgar Romero | Expert Chiropractor in Miami, FL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-xs py-2 text-center px-4">
+        Exclusive preview crafted for Dr. Edgar Romero — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-blue-900 mb-4">Dr. Edgar Romero</h1>
+        <p class="text-xl text-slate-600 mb-8 max-w-2xl mx-auto">Providing expert chiropractic care to the Miami community. Restore your health and mobility today.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="https://wa.me/13054453130" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-bold transition">Book via WhatsApp</a>
+            <a href="tel:+13054453130" class="bg-blue-900 hover:bg-blue-800 text-white px-8 py-4 rounded-lg font-bold transition">Call Now: (305) 445-3130</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="py-16 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Chiropractic Services</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                <h3 class="text-xl font-bold mb-2">Spinal Adjustments & Alignment</h3>
+                <p class="text-slate-600">Precision adjustments to restore joint mobility and improve nervous system function.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                <h3 class="text-xl font-bold mb-2">Back & Neck Pain Relief</h3>
+                <p class="text-slate-600">Targeted treatments to alleviate chronic pain and restore your quality of life.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                <h3 class="text-xl font-bold mb-2">Sciatica & Disc Care</h3>
+                <p class="text-slate-600">Specialized care for nerve-related pain and herniated disc recovery.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                <h3 class="text-xl font-bold mb-2">Posture Correction</h3>
+                <p class="text-slate-600">Correcting imbalances caused by modern lifestyle habits and desk work.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                <h3 class="text-xl font-bold mb-2">Sports Injury Recovery</h3>
+                <p class="text-slate-600">Helping athletes recover faster and return to peak performance safely.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                <h3 class="text-xl font-bold mb-2">Spinal Decompression Therapy</h3>
+                <p class="text-slate-600">Non-surgical relief for spinal pressure and chronic disc issues.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-blue-50 py-16 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-yellow-500 text-2xl mb-4">★★★★★</div>
+            <p class="text-lg italic text-slate-700 mb-6">"Dr.Romero is the best ! Very knowledgeable , passionate for his profession and genuinely cares for each of his patients. I’ve been coming here for a few years and I have recommended him to everyone IMore"</p>
+            <p class="font-bold text-blue-900">4.9 stars from 50 verified Google reviews</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="py-16 px-6 max-w-md mx-auto">
+        <h2 class="text-2xl font-bold mb-6 text-center">Book an Appointment</h2>
+        <form id="bookingForm" class="space-y-4">
+            <input type="text" id="name" placeholder="Your Name" required class="w-full p-3 border rounded-lg">
+            <input type="tel" id="phone" placeholder="Your Phone" required class="w-full p-3 border rounded-lg">
+            <select id="service" class="w-full p-3 border rounded-lg">
+                <option>Spinal Adjustments</option>
+                <option>Back & Neck Pain</option>
+                <option>Sciatica & Disc Care</option>
+                <option>Posture Correction</option>
+                <option>Sports Injury</option>
+                <option>Spinal Decompression</option>
+            </select>
+            <button type="submit" class="w-full bg-blue-900 text-white py-4 rounded-lg font-bold">Send Booking Request</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 text-slate-500 text-sm">
+        <p>1821 SW 27th Ave, Miami, FL 33145</p>
+        <p>&copy; 2023 Dr. Edgar Romero Chiropractic</p>
+    </footer>
+
+    <!-- Sticky Mobile Bar -->
+    <div class="fixed bottom-0 left-0 w-full bg-white border-t flex md:hidden">
+        <a href="tel:+13054453130" class="flex-1 text-center py-4 text-blue-900 font-bold border-r">Call</a>
+        <a href="https://wa.me/13054453130" class="flex-1 text-center py-4 text-green-600 font-bold">WhatsApp</a>
+    </div>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const msg = `Hello Dr. Romero, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+            window.location.href = "https://wa.me/13054453130?text=" + encodeURIComponent(msg);
+        });
+    </script>
+</body>
+</html>
