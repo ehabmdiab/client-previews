@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>American Health Centers | Premier Medical Clinic in Miami, FL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-center py-2 text-xs font-medium">
+        Exclusive preview crafted for American Health Centers — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white py-16 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold text-blue-900 mb-4">American Health Centers</h1>
+        <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">Providing compassionate, high-quality medical care in the heart of Miami, FL. Your health is our priority.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="https://wa.me/13059030137" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition">Book via WhatsApp</a>
+            <a href="tel:+13059030137" class="bg-blue-900 hover:bg-blue-800 text-white px-8 py-4 rounded-lg font-bold text-lg transition">Call Now: (305) 903-0137</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="py-16 px-6 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Medical Services</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Primary Care & Checkups</h3>
+                <p class="text-gray-600">Comprehensive physical exams and routine health maintenance for patients of all ages.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Urgent Walk-In Care</h3>
+                <p class="text-gray-600">Immediate medical attention for non-life-threatening illnesses and minor injuries.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Lab Testing & Diagnostics</h3>
+                <p class="text-gray-600">On-site diagnostic testing to provide fast, accurate results for your peace of mind.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Preventive Health Screenings</h3>
+                <p class="text-gray-600">Proactive screenings to detect potential health issues before they become serious.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Chronic Condition Management</h3>
+                <p class="text-gray-600">Personalized care plans for managing diabetes, hypertension, and other chronic conditions.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-semibold mb-3 text-blue-900">Follow-Ups & Consultations</h3>
+                <p class="text-gray-600">Dedicated time to review your progress, adjust treatments, and answer your health questions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-blue-50 py-16 px-6">
+        <div class="max-w-3xl mx-auto text-center">
+            <div class="text-yellow-500 text-2xl mb-4">★★★★★</div>
+            <p class="text-xl italic text-gray-800 mb-6">"I came to live in this country since I was a child, and for the first time I found a place where patients are treated so well, not long lines, flexible hours for those of us who work during the day, appointments available for the same week."</p>
+            <p class="font-bold text-blue-900">— Verified Google Review (50 Reviews Total)</p>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="py-16 px-6 max-w-md mx-auto">
+        <h2 class="text-2xl font-bold text-center mb-8">Request an Appointment</h2>
+        <form id="bookingForm" class="space-y-4">
+            <input type="text" id="name" placeholder="Your Name" required class="w-full p-3 border rounded-lg">
+            <input type="tel" id="phone" placeholder="Your Phone Number" required class="w-full p-3 border rounded-lg">
+            <select id="service" class="w-full p-3 border rounded-lg">
+                <option>Primary Care</option>
+                <option>Urgent Care</option>
+                <option>Lab Testing</option>
+                <option>Other</option>
+            </select>
+            <button type="submit" class="w-full bg-blue-900 text-white py-4 rounded-lg font-bold hover:bg-blue-800">Send Booking Request</button>
+        </form>
+    </section>
+
+    <footer class="py-8 text-center text-gray-500 text-sm">
+        <p>3241 NW 7th St, Miami, FL 33125</p>
+        <p>&copy; 2023 American Health Centers. All rights reserved.</p>
+    </footer>
+
+    <!-- Sticky Mobile Bottom Bar -->
+    <div class="fixed bottom-0 left-0 w-full bg-white border-t flex md:hidden">
+        <a href="tel:+13059030137" class="flex-1 py-4 text-center font-bold text-blue-900 border-r">Call</a>
+        <a href="https://wa.me/13059030137" class="flex-1 py-4 text-center font-bold text-green-600">WhatsApp</a>
+    </div>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = `Hello, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+            window.location.href = `https://wa.me/13059030137?text=${encodeURIComponent(message)}`;
+        });
+    </script>
+</body>
+</html>
