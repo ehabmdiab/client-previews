@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leo Auto Repair | Trusted Car Repair in Miami, FL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-center py-2 text-sm px-4">
+        Exclusive preview crafted for Leo Auto Repair — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white border-b border-gray-200">
+        <nav class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-2xl font-bold text-blue-900 mb-4 md:mb-0">LEO AUTO REPAIR</div>
+            <div class="flex gap-4">
+                <a href="https://wa.me/13056335040" class="bg-green-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-700 transition">Book via WhatsApp</a>
+                <a href="tel:+13056335040" class="bg-blue-900 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-800 transition">Call Now</a>
+            </div>
+        </nav>
+        <div class="max-w-6xl mx-auto px-6 py-16 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">Expert Car Repair in Miami, FL</h1>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">Reliable, professional, and affordable auto services at 2800 NW 17th Ave. Get your car back on the road today.</p>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Engine Diagnostics & Repair</h3>
+                <p class="text-gray-600">Advanced computer diagnostics to identify and fix engine issues quickly and accurately.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Brake & Suspension Service</h3>
+                <p class="text-gray-600">Ensure your safety with professional brake pad replacements and suspension tuning.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Oil Change & Maintenance</h3>
+                <p class="text-gray-600">Keep your engine running smoothly with high-quality oil changes and routine checkups.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">AC & Cooling System Repair</h3>
+                <p class="text-gray-600">Stay cool in the Miami heat with our expert air conditioning and cooling system repairs.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Transmission Service</h3>
+                <p class="text-gray-600">Comprehensive transmission maintenance and repair to keep your vehicle shifting perfectly.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Tire & Wheel Alignment</h3>
+                <p class="text-gray-600">Improve handling and fuel efficiency with our professional tire services and alignment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-blue-50 py-16">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Trusted by Our Community</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-lg">
+                <div class="text-yellow-500 text-2xl mb-4">★★★★☆ <span class="text-gray-400 text-lg">(4.1 / 5.0 from 50 reviews)</span></div>
+                <p class="text-lg italic text-gray-700 mb-6">"They are super friendly and great priced here. They helped me right away when my engine was overheating and fixed the problem. I highly recommend this Auto Shop. I will definitely be coming back for any car needs I have."</p>
+                <p class="font-bold text-blue-900">— Verified Google Review</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="max-w-2xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-center mb-8">Book an Appointment</h2>
+        <form id="bookingForm" class="bg-white p-8 rounded-xl shadow-md border border-gray-200">
+            <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Name</label>
+                <input type="text" id="name" required class="w-full p-3 border rounded-lg">
+            </div>
+            <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Phone</label>
+                <input type="tel" id="phone" required class="w-full p-3 border rounded-lg">
+            </div>
+            <div class="mb-6">
+                <label class="block text-sm font-medium mb-1">Service Needed</label>
+                <select id="service" class="w-full p-3 border rounded-lg">
+                    <option>Engine Diagnostics</option>
+                    <option>Brake Service</option>
+                    <option>Oil Change</option>
+                    <option>AC Repair</option>
+                    <option>Transmission</option>
+                    <option>Tire/Alignment</option>
+                </select>
+            </div>
+            <button type="submit" class="w-full bg-blue-900 text-white py-4 rounded-lg font-bold hover:bg-blue-800">Send Booking Request</button>
+        </form>
+    </section>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const msg = `Hello, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+            window.location.href = `https://wa.me/13056335040?text=${encodeURIComponent(msg)}`;
+        });
+    </script>
+
+    <!-- Sticky Mobile Bottom Bar -->
+    <div class="md:hidden fixed bottom-0 w-full bg-white border-t border-gray-200 flex p-2 gap-2">
+        <a href="tel:+13056335040" class="flex-1 bg-blue-900 text-white text-center py-3 rounded-lg font-bold">Call</a>
+        <a href="https://wa.me/13056335040" class="flex-1 bg-green-600 text-white text-center py-3 rounded-lg font-bold">WhatsApp</a>
+    </div>
+
+    <footer class="text-center py-8 text-gray-500 text-sm mb-16 md:mb-0">
+        &copy; 2023 Leo Auto Repair. 2800 NW 17th Ave, Miami, FL 33142.
+    </footer>
+
+</body>
+</html>
