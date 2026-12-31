@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joe's Auto Repair | Trusted Car Repair in Houston, TX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Top Banner -->
+    <div class="bg-blue-900 text-white text-xs py-2 text-center px-4">
+        Exclusive preview crafted for Joe's Auto Repair — fully customizable on your own domain
+    </div>
+
+    <!-- Hero Section -->
+    <header class="bg-white border-b border-gray-200">
+        <nav class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-2xl font-bold text-blue-900 mb-4 md:mb-0">Joe's Auto Repair</div>
+            <div class="flex gap-4">
+                <a href="https://wa.me/17137332500" class="bg-green-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-green-700 transition">Book via WhatsApp</a>
+                <a href="tel:+17137332500" class="bg-blue-900 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-800 transition">Call Now</a>
+            </div>
+        </nav>
+        <div class="max-w-6xl mx-auto px-6 py-16 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6">Expert Auto Repair in <span class="text-blue-600">Houston, TX</span></h1>
+            <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">Reliable, professional, and fast service at 9427 Cullen Blvd. Join 50+ satisfied customers today.</p>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Engine Diagnostics & Repair</h3>
+                <p class="text-gray-600">Advanced computer diagnostics to identify and fix engine issues quickly and accurately.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Brake & Suspension Service</h3>
+                <p class="text-gray-600">Ensure your safety with professional brake pad replacements and suspension tuning.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Oil Change & Maintenance</h3>
+                <p class="text-gray-600">Keep your engine running smooth with premium oil changes and routine fluid checks.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">AC & Cooling System Repair</h3>
+                <p class="text-gray-600">Stay cool in the Houston heat with our expert AC recharge and cooling system repairs.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Transmission Service</h3>
+                <p class="text-gray-600">Expert transmission maintenance and repair to keep your vehicle shifting perfectly.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                <h3 class="text-xl font-bold mb-2">Tire & Wheel Alignment</h3>
+                <p class="text-gray-600">Improve handling and tire longevity with our precision alignment services.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="bg-blue-50 py-16">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="text-yellow-500 text-2xl mb-4">★★★★★</div>
+            <h3 class="text-2xl font-bold mb-6">4.9 Stars from 50 Verified Reviews</h3>
+            <blockquote class="text-xl italic text-gray-700 mb-6">"My experience was great, awesome customer service. Went in for a timing belt replacement, appointment of course, job was done in one day, got my truck back running smooth as ever. Cullen auto service was a great option, thanks guys for making my day!"</blockquote>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="max-w-xl mx-auto px-6 py-16">
+        <h2 class="text-2xl font-bold mb-6 text-center">Book Your Appointment</h2>
+        <form id="bookingForm" class="space-y-4">
+            <input type="text" id="name" placeholder="Your Name" required class="w-full p-3 border rounded-lg">
+            <input type="tel" id="phone" placeholder="Your Phone Number" required class="w-full p-3 border rounded-lg">
+            <select id="service" class="w-full p-3 border rounded-lg">
+                <option>Engine Diagnostics</option>
+                <option>Brake & Suspension</option>
+                <option>Oil Change</option>
+                <option>AC Repair</option>
+                <option>Transmission</option>
+                <option>Tire & Alignment</option>
+            </select>
+            <button type="submit" class="w-full bg-blue-900 text-white py-3 rounded-lg font-bold hover:bg-blue-800">Send Booking Request</button>
+        </form>
+    </section>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = `Hi, I would like to book an appointment. Name: ${name}, Phone: ${phone}, Service: ${service}`;
+            window.location.href = `https://wa.me/17137332500?text=${encodeURIComponent(message)}`;
+        });
+    </script>
+
+    <!-- Sticky Mobile Footer -->
+    <div class="fixed bottom-0 w-full bg-white border-t border-gray-200 p-4 flex gap-4 md:hidden">
+        <a href="tel:+17137332500" class="flex-1 text-center bg-blue-900 text-white py-3 rounded-lg font-bold">Call Now</a>
+        <a href="https://wa.me/17137332500" class="flex-1 text-center bg-green-600 text-white py-3 rounded-lg font-bold">WhatsApp</a>
+    </div>
+
+    <footer class="text-center py-8 text-gray-500 text-sm">
+        &copy; 2023 Joe's Auto Repair. 9427 Cullen Blvd, Houston, TX 77051.
+    </footer>
+
+</body>
+</html>
